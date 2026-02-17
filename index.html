@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motion Lab - Three.js</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="three-canvas"></canvas>
+
+    <aside class="control-dock">
+      <p class="kicker">MOTION LAB</p>
+      <h1>Avatar Performance</h1>
+      <p class="lead">Escoge un movimiento real y el personaje cambia de secuencia.</p>
+
+      <div class="mode-grid">
+        <button class="mode-btn is-active" data-action="run_roll" onclick="setMode(this, 'run_roll')">
+          <span class="title">Run To Rolling</span>
+          <span class="meta">Entrada dinamica</span>
+        </button>
+        <button class="mode-btn" data-action="golf_drive" onclick="setMode(this, 'golf_drive')">
+          <span class="title">Golf Drive</span>
+          <span class="meta">Swing tecnico</span>
+        </button>
+        <button class="mode-btn" data-action="soccer_trip" onclick="setMode(this, 'soccer_trip')">
+          <span class="title">Soccer Trip</span>
+          <span class="meta">Caida dramatica</span>
+        </button>
+      </div>
+
+      <div class="utility-row">
+        <button class="util-btn" id="camFront">Camara frontal</button>
+        <button class="util-btn" id="camWide">Camara abierta</button>
+      </div>
+
+      <p id="status-text">Cargando assets...</p>
+    </aside>
+
+    <script type="module" src="./js/main.js"></script>
+    <script>
+      function setMode(btn, action) {
+        document.querySelectorAll('.mode-btn').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        if (window.changeAnimation) window.changeAnimation(action);
+      }
+    </script>
+  </body>
+</html>
