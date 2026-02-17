@@ -10,7 +10,7 @@ Prototipo web de escena 3D interactiva con control de movimientos sobre avatar h
 
 ## Demo
 
-[![Abrir demo](https://img.shields.io/badge/Abrir-Demo%20Online-005BFF?style=for-the-badge)](https://TU-USUARIO.github.io/TU-REPO/)
+[![Abrir demo](https://img.shields.io/badge/Abrir-Demo%20Online-005BFF?style=for-the-badge)](https://mariosahuco.github.io/3D-Canva/)
 
 ## Que hace esta aplicacion
 
